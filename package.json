@@ -1,0 +1,35 @@
+{
+  "name": "activate-my-bitcoin",
+  "version": "1.0.0",
+  "description": "Bitcoin Activation DeFi Meme App with OP_NET Wallet Integration",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:contract": "asc contracts/BitcoinActivation.ts --target release --outFile build/BitcoinActivation.wasm --optimize"
+  },
+  "keywords": [
+    "bitcoin",
+    "opnet",
+    "defi",
+    "meme",
+    "activation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@assemblyscript/loader": "^0.28.9",
+    "@btc-vision/as-bignum": "^0.1.2",
+    "@btc-vision/assemblyscript": "^0.29.2",
+    "@btc-vision/bitcoin": "^7.0.0-rc.6",
+    "@btc-vision/btc-runtime": "^1.11.0-rc.10",
+    "@btc-vision/opnet-transform": "^1.2.0",
+    "as-bignum": "^0.2.0",
+    "opnet": "^1.8.1-rc.15",
+    "vite": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}

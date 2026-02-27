@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activate My Bitcoin 🔥</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="stylesheet" href="/styles/main.css">
+    <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+    <div id="app">
+        <!-- Demo Version Banner -->
+        <div class="demo-banner">
+            <span class="demo-text" data-i18n="demo_banner">🎮 Just Vibe</span>
+        </div>
+
+        <!-- Background Music Player -->
+        <div class="music-player">
+            <button id="musicToggle" class="music-toggle" title="Музика">
+                <span class="music-icon">🎵</span>
+            </button>
+        </div>
+
+        <div class="background-container">
+            <img src="/images/background.png" alt="Background" class="background-image">
+        </div>
+        
+        <div class="content-container">
+            <header class="header">
+                <img src="/images/logo.png" alt="Bitcoin Logo" class="logo" id="logoRefresh" title="Refresh Page">
+                <div class="header-controls">
+                    <!-- Language Switcher -->
+                    <div class="language-switcher">
+                        <button id="langEn" class="lang-btn active" data-lang="en">EN</button>
+                        <button id="langUa" class="lang-btn" data-lang="ua">UA</button>
+                    </div>
+                    <div id="walletInfo" class="wallet-info hidden">
+                        <img src="/images/wallet_icon.png" alt="Wallet" class="wallet-icon">
+                        <span id="walletAddress" class="wallet-address"></span>
+                        <button id="disconnectBtn" class="disconnect-btn" data-i18n="disconnect">Disconnect</button>
+                    </div>
+                </div>
+            </header>
+
+            <main class="main-content">
+                <div id="connectSection" class="connect-section">
+                    <h1 class="title" data-i18n="connect_title">Activate Your Bitcoin Power! 🚀</h1>
+                    <button id="connectWalletBtn" class="connect-wallet-btn">
+                        <img src="/images/btc_icon.png" alt="BTC" class="btn-icon">
+                        <span data-i18n="connect_wallet">Connect OP_NET Wallet</span>
+                    </button>
+                </div>
+
+                <div id="activationSection" class="activation-section hidden">
+                    <div class="activation-container">
+                        <button id="activateBtn" class="activate-btn pulse">
+                            <img src="/images/flame_icon.png" alt="Flame" class="flame-icon">
+                            <span data-i18n="activate_button">ACTIVATE MY BITCOIN</span>
+                            <img src="/images/flame_icon.png" alt="Flame" class="flame-icon">
+                        </button>
+                        <div id="activationFeedback" class="activation-feedback hidden"></div>
+                    </div>
+
+                    <div class="stats-container">
+                        <div class="stats-panel user-stats">
+                            <h3 data-i18n="your_stats">Your Stats 👤</h3>
+                            <div class="stat-item">
+                                <span class="stat-label" data-i18n="activations">Activations:</span>
+                                <span id="userActivations" class="stat-value">0</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Status:</span>
+                                <span id="userStatus" class="stat-badge">Bitcoin Activator</span>
+                            </div>
+                        </div>
+
+                        <div class="stats-panel global-stats">
+                            <h3 data-i18n="global_stats">Global Stats 🌍</h3>
+                            <div class="stat-item">
+                                <span class="stat-label" data-i18n="total_activations">Total Activations:</span>
+                                <span id="totalActivations" class="stat-value">0</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label" data-i18n="total_users">Active Wallets:</span>
+                                <span id="totalUsers" class="stat-value">0</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="leaderboard-container">
+                        <h3 data-i18n="leaderboard">🏆 Top Activators</h3>
+                        <div id="leaderboard" class="leaderboard">
+                            <div class="loading" data-i18n="loading_leaderboard">Loading leaderboard...</div>
+                        </div>
+                    </div>
+
+                    <div class="transactions-container">
+                        <h3 data-i18n="transaction_history">📜 Your Transactions</h3>
+                        <div id="transactionsList" class="transactions-list">
+                            <div class="loading" data-i18n="no_transactions">No transactions yet</div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="footer">
+                <div class="footer-content">
+                    <p data-i18n="footer_text">Powered by Bitcoin Layer 1 & OP_NET 🔥</p>
+                    <div class="social-links">
+                        <a href="https://x.com/opnetbtc" target="_blank" class="social-link" title="Follow OP_NET on X/Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                        <a href="https://opnet.org/" target="_blank" class="social-link" title="OP.NET Official Website">
+                            <img src="/opnet-icon.svg" alt="OP.NET" width="20" height="20">
+                        </a>
+                        <a href="https://discord.com/invite/opnet" target="_blank" class="social-link" title="Join OP_NET Discord">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515a.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0a12.64 12.64 0 0 0-.617-1.25a.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 4.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057a19.9 19.9 0 0 0 5.993 3.03a.078.078 0 0 0 .084-.028a14.09 14.09 0 0 0 1.226-1.994a.076.076 0 0 0-.041-.106a13.107 13.107 0 0 1-1.872-.892a.077.077 0 0 1-.008-.128a10.2 10.2 0 0 0 .372-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127a12.299 12.299 0 0 1-1.873.892a.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028a19.839 19.839 0 0 0 6.002-3.03a.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.956-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.955-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.946 2.418-2.157 2.418z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <div id="errorModal" class="modal hidden">
+        <div class="modal-content">
+            <h3>⚠️ Activation Failed</h3>
+            <p id="errorMessage">Something went wrong. Please try again.</p>
+            <button id="closeErrorBtn" class="modal-btn">Close</button>
+        </div>
+    </div>
+
+    <audio id="activateSound" src="/sounds/activate.mp3" preload="auto"></audio>
+    <audio id="connectSound" src="/sounds/connect.mp3" preload="auto"></audio>
+    <audio id="errorSound" src="/sounds/error.mp3" preload="auto"></audio>
+
+</body>
+</html>
